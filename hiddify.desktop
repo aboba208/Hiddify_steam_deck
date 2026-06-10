@@ -1,0 +1,21 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+StartupWMClass=app.hiddify.com
+Name=Hiddify
+GenericName=Hiddify
+Exec=LD_LIBRARY_PATH=usr/lib hiddify %u
+Icon=hiddify
+Type=Application
+StartupNotify=true
+MimeType=x-scheme-handler/hiddify;x-scheme-handler/v2ray;x-scheme-handler/v2rayn;x-scheme-handler/v2rayng;x-scheme-handler/clash;x-scheme-handler/clashmeta;x-scheme-handler/sing-box;
+Categories=Network
+Keywords=Hiddify;Proxy;VPN;V2ray;Nekoray;Xray;Psiphon;OpenVPN
+Actions=start;stop
+
+[Desktop Action start]
+Name=Start
+Exec=LD_LIBRARY_PATH=usr/lib hiddify --start %u
+
+[Desktop Action stop]
+Name=Stop
+Exec=LD_LIBRARY_PATH=usr/lib hiddify --stop %u

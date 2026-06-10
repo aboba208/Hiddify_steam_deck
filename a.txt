@@ -1,0 +1,1 @@
+"/home/deck/hiddify_VPN/start.sh" --window-size=1280,800 --ozone-platform=wayland --no-sandbox
